@@ -1,6 +1,6 @@
 # Overview
 
-[[Get Started]]]
+[[Get Started]]
 
 # Usage
 
