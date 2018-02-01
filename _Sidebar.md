@@ -1,32 +1,14 @@
 # Overview
 
-# Overview
-[[Quick start]]
+[[Get Started]]]
 
-[[Browser benefits]]
+# Usage
 
-[[Features]]
+[[Customize Module]]
 
-[[Examples]]
+# API
+[[Index API]]
 
-# Test design
-[[Interfaces]]
+[[Modules API]]
 
-[[XML specification]]
 
-[[Test_create tool]]
-
-[[Pooling tests]]
-
-# Running a test
-[[Local test]]
-
-[[Remote test]]
-
-[[Sample rate]]
-
-# Other
-
-[[Analysis and diagnostics]]
-
-[[Troubleshooting]]
